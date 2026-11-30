@@ -1,0 +1,8 @@
+/tools/
+__pycache__/
+*.py[cod]
+/solutions/HW1/data/amazon/*.json.gz
+/solutions/HW1/output/amazon_low_rated/.*
+/solutions/HW1/output/amazon_low_rated/_SUCCESS
+/solutions/HW2/data/*.csv
+/solutions/HW4/data/ml-latest/

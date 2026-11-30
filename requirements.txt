@@ -1,0 +1,10 @@
+folium==1.0.0
+ipykernel==7.4.0
+ipython==9.19.1
+jupyterlab==4.6.6
+kafka-python==2.0.2
+pandas==2.3.3
+pyarrow==26.0.1
+pyspark==4.3.0
+shapely==2.2.0
+Telethon==1.46.0

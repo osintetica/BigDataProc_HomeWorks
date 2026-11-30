@@ -1,0 +1,9 @@
+.env
+*.session
+*.session-*
+.venv/
+output/*
+!output/message_counts_*/
+output/message_counts_*/*.tmp
+!output/proper_names_by_channel_*.csv
+!output/proper_names_*.md
